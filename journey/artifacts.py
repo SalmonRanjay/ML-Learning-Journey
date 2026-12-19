@@ -39,6 +39,13 @@ class ProjectPaths:
     def preprocessor(self) -> Path:
         return self.splits_folder / "preprocessor_unfitted.joblib"
 
+    @property
+    def results_folder(self) -> Path:
+        return self.root / "data" / "results"
+
+    def metrics_file(self, name: str) -> Path:
+        return self.results_folder / f"{name}.csv"
+
 
 @dataclass(frozen=True)
 class DataSplits:
@@ -70,3 +77,13 @@ def save_preprocessor(preprocessor, paths: ProjectPaths) -> None:
 
 def load_preprocessor(paths: ProjectPaths):
     return joblib.load(paths.preprocessor)
+
+
+def save_metrics(metrics_table: pd.DataFrame, name: str, paths: ProjectPaths) -> None:
+    """Each model notebook saves its scores so the final comparison can read them all."""
+    paths.results_folder.mkdir(parents=True, exist_ok=True)
+    metrics_table.to_csv(paths.metrics_file(name))
+
+
+def load_metrics(name: str, paths: ProjectPaths) -> pd.DataFrame:
+    return pd.read_csv(paths.metrics_file(name), index_col=0)
