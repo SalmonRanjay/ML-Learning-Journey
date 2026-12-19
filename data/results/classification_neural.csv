@@ -1,0 +1,2 @@
+,accuracy,precision,recall,F1,ROC_AUC
+Neural net (embeddings),0.837,0.811,0.875,0.842,0.9
