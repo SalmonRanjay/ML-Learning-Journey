@@ -1,0 +1,308 @@
+area,construction_year,rooms,bathrooms,balcony,storage,parking,furnished,garage,garden,energy,facilities,neighborhood,rent,garden_area_m2,is_premium
+144.0,1903.0,3,1,no,no,yes,yes,no,no,F,bath toilet,Passeerdersgrachtbuurt,2750,0.0,1
+50.0,1934.0,3,1,no,no,no,no,no,no,A,no_facilities_listed,Gibraltarbuurt,1480,0.0,0
+93.0,1969.0,4,1,no,no,no,yes,no,no,D,no_facilities_listed,Rechte H-buurt,1800,0.0,1
+70.0,1930.0,2,1,no,yes,no,no,no,yes,D,storage_space shower toilet,Orteliusbuurt Zuid,1600,49.0,0
+101.0,1979.0,4,1,no,yes,yes,no,no,no,B,lift storage_space roof_terrace shower,L-buurt,1700,0.0,0
+84.0,1985.0,4,1,yes,yes,yes,yes,no,no,D,storage_space toilet,Buitenveldert Zuidwest,1750,0.0,0
+59.0,1905.0,2,1,no,no,no,yes,no,no,unknown,toilet,Weesperzijde Midden/Zuid,1500,0.0,0
+55.0,1906.0,1,1,no,no,no,no,no,no,B,no_facilities_listed,Willibrordusbuurt,1295,0.0,0
+170.0,1906.0,3,2,yes,no,no,no,no,no,G,lift,Langestraat e.o.,3250,0.0,1
+30.0,1907.0,2,1,no,no,yes,yes,no,no,B,no_facilities_listed,Noordwestkwadrant Indische buurt Noord,1200,0.0,0
+65.0,1905.0,2,1,yes,no,no,yes,no,no,D,shower,Sarphatiparkbuurt,1350,0.0,0
+65.0,1935.0,3,1,no,no,no,no,no,yes,B,toilet,John Franklinbuurt,1750,45.0,0
+120.0,1730.0,3,1,no,no,no,yes,no,no,unknown,toilet,Weteringbuurt,2500,0.0,1
+80.0,1979.0,3,1,yes,yes,no,no,no,no,unknown,storage_space,L-buurt,1350,0.0,0
+45.0,1894.0,2,1,no,no,no,no,no,no,unknown,shower toilet,Cornelis Troostbuurt,1300,0.0,0
+65.0,1925.0,2,1,yes,no,no,yes,no,no,unknown,no_facilities_listed,Noordwestkwadrant Indische buurt Noord,1685,0.0,0
+119.0,2006.0,3,2,yes,no,no,yes,no,no,A,shower bath toilet,Vivaldi,2500,0.0,1
+95.0,2006.0,3,1,yes,yes,yes,yes,yes,no,unknown,lift storage_space,Burgemeester Tellegenbuurt Oost,1850,0.0,1
+75.0,1990.0,3,1,no,yes,no,no,no,no,C,storage_space bath toilet,Amstelveldbuurt,1975,0.0,1
+72.0,1934.0,3,1,yes,no,no,yes,no,no,E,toilet,Scheldebuurt West,1900,0.0,1
+80.0,1930.0,2,1,no,no,no,yes,no,no,B,cable_tv internet_connection,Frederik Hendrikbuurt Noord,3999,0.0,1
+32.0,1992.0,1,1,no,no,no,yes,no,no,A,roof_terrace bath,IJselbuurt Oost,1050,0.0,0
+115.0,1900.0,3,1,no,no,no,yes,no,no,D,no_facilities_listed,Sarphatiparkbuurt,2350,0.0,1
+42.0,1938.0,3,1,yes,no,no,no,no,no,A,shower toilet,Bellamybuurt Noord,1350,0.0,0
+70.0,1998.0,2,1,yes,yes,no,no,no,no,B,storage_space bath toilet,De Aker Oost,1400,0.0,0
+105.0,1911.0,3,1,yes,no,no,yes,no,no,unknown,bath toilet,Willibrordusbuurt,2750,0.0,1
+193.0,1926.0,6,2,yes,no,no,no,no,no,unknown,shower toilet,Minervabuurt Noord,4500,0.0,1
+100.0,1906.0,3,1,yes,no,no,yes,no,no,unknown,no_facilities_listed,Duivelseiland,2250,0.0,1
+67.0,1923.0,3,1,no,no,no,no,no,no,C,shower bath toilet,Duivelseiland,1850,0.0,1
+50.0,1906.0,3,2,no,no,yes,no,no,no,C,shower bath toilet,Anjeliersbuurt Zuid,1650,0.0,0
+100.0,2010.0,3,1,yes,yes,yes,yes,yes,no,D,air_conditioning storage_space bath toilet,Utrechtsebuurt Zuid,2850,0.0,1
+75.0,1876.0,2,1,yes,no,yes,yes,no,no,unknown,bath toilet,Concertgebouwbuurt,1850,0.0,1
+80.0,1980.0,2,1,no,no,no,yes,no,no,A,no_facilities_listed,Andreasterrein,1995,0.0,1
+60.0,1920.0,3,1,no,no,yes,no,no,no,A,roof_terrace toilet,Frederik Hendrikbuurt Zuidoost,1850,0.0,1
+110.0,1930.0,3,1,yes,no,no,yes,no,no,unknown,roof_terrace bath,Anjeliersbuurt Noord,2225,0.0,1
+130.0,1928.0,4,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Olympisch Stadion e.o.,2000,0.0,1
+105.0,2014.0,4,1,yes,no,yes,yes,no,no,A,lift bath toilet,Zuidwestkwadrant Osdorp Zuid,1850,0.0,1
+70.0,1887.0,3,1,no,no,yes,no,no,no,C,no_facilities_listed,Lizzy Ansinghbuurt,1950,0.0,1
+80.0,1900.0,3,1,yes,no,no,yes,no,no,unknown,shower bath toilet,Linnaeusparkbuurt,1985,0.0,1
+70.0,1989.0,3,1,yes,no,no,yes,no,no,unknown,toilet,Cremerbuurt West,1700,0.0,0
+65.0,1931.0,3,1,yes,no,no,yes,no,no,unknown,bath toilet,Paramariboplein e.o.,1750,0.0,0
+31.0,1879.0,2,1,no,no,no,yes,no,no,unknown,toilet,Frans Halsbuurt,1265,0.0,0
+50.0,1912.0,3,1,no,no,no,yes,no,no,C,toilet,Noordwestkwadrant Indische buurt Zuid,1700,0.0,0
+65.0,1906.0,2,1,yes,no,no,yes,no,no,unknown,shower toilet,Cremerbuurt West,1600,0.0,0
+60.0,1975.0,2,1,yes,yes,no,no,no,no,unknown,storage_space toilet,Weesperzijde Midden/Zuid,1750,0.0,0
+40.0,1965.0,2,1,yes,no,yes,no,no,no,D,no_facilities_listed,Delflandpleinbuurt West,1450,0.0,0
+160.0,1900.0,4,1,yes,yes,no,no,no,no,unknown,storage_space roof_terrace shower bath toilet,Hondecoeterbuurt,3800,0.0,1
+70.0,1980.0,2,1,no,no,no,yes,no,no,unknown,lift toilet,Leliegracht e.o.,1750,0.0,0
+50.0,1900.0,2,1,yes,no,yes,yes,no,no,D,no_facilities_listed,Schinkelbuurt Zuid,1395,0.0,0
+95.0,1885.0,4,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Leidsegracht Noord,2650,0.0,1
+51.0,1905.0,2,1,no,no,no,yes,no,no,unknown,bath,de Plantage,1750,0.0,0
+210.0,1925.0,5,3,no,no,no,yes,no,no,unknown,no_facilities_listed,Valeriusbuurt West,7000,0.0,1
+70.0,1929.0,3,1,yes,no,no,yes,no,no,C,bath,Wielingenbuurt,1700,0.0,0
+100.0,1790.0,3,1,no,no,no,yes,no,no,B,toilet,Weteringbuurt,2895,0.0,1
+45.0,1906.0,2,1,yes,no,no,no,no,no,B,shower bath toilet,Westerstaatsman,1750,0.0,0
+82.0,2002.0,4,1,no,no,no,yes,no,no,B,toilet,Osdorpplein e.o.,1750,0.0,0
+85.0,2007.0,3,1,yes,no,yes,yes,yes,no,A,toilet,Uilenburg,2200,0.0,1
+150.0,1890.0,3,2,yes,no,yes,yes,no,no,A,cable_tv internet_connection fireplace bath toilet,Concertgebouwbuurt,3450,0.0,1
+90.0,1920.0,3,1,no,no,no,yes,no,no,unknown,toilet,Helmersbuurt Oost,1650,0.0,0
+93.0,2006.0,3,1,yes,no,no,yes,no,no,A,no_facilities_listed,Meer en Oever,1800,0.0,1
+113.0,1834.0,3,1,no,no,yes,yes,no,no,B,toilet,Nes e.o.,2000,0.0,1
+90.0,1900.0,3,1,no,no,no,yes,no,no,unknown,bath,Leidsegracht Noord,1850,0.0,1
+106.0,1903.0,3,1,no,no,no,no,no,no,B,shower,Lootsbuurt,2100,0.0,1
+90.0,1628.0,3,1,no,no,no,yes,no,no,unknown,toilet,Burgwallen Oost,2150,0.0,1
+43.0,1879.0,3,1,no,no,yes,no,no,no,A,roof_terrace toilet,Frans Halsbuurt,1650,0.0,0
+95.0,,2,1,no,no,no,yes,no,no,unknown,toilet,Leliegracht e.o.,2000,0.0,1
+60.0,1800.0,2,1,no,yes,yes,yes,yes,no,unknown,lift storage_space shower bath toilet,Houthavens Oost,1650,0.0,0
+70.0,1905.0,3,1,no,no,no,yes,no,no,unknown,air_conditioning,Felix Meritisbuurt,1900,0.0,1
+185.0,1906.0,5,2,yes,no,no,no,no,no,E,shower bath toilet,Weesperbuurt,4000,0.0,1
+55.0,1905.0,2,1,yes,no,yes,yes,no,no,D,no_facilities_listed,Bellamybuurt Noord,1650,0.0,0
+74.0,1986.0,2,1,no,no,no,yes,no,no,unknown,no_facilities_listed,IJplein e.o.,1400,0.0,0
+75.0,1870.0,2,1,yes,no,no,no,no,no,C,bath toilet,P.C. Hooftbuurt,1700,0.0,0
+70.0,1688.0,3,1,no,no,no,yes,no,no,unknown,toilet,Van Loonbuurt,1950,0.0,1
+75.0,1910.0,3,1,no,no,no,yes,no,no,unknown,toilet,Elandsgrachtbuurt,1950,0.0,1
+130.0,1969.0,4,1,no,no,no,yes,no,no,unknown,lift bath toilet,Buitenveldert Zuidoost,2450,0.0,1
+73.0,1912.0,3,1,no,no,no,yes,no,no,C,roof_terrace shower bath toilet,Westerstaatsman,2200,0.0,1
+119.0,2015.0,4,1,yes,no,no,yes,no,no,A+,bath toilet,RI Oost terrein,2000,0.0,1
+142.0,1896.0,3,2,yes,no,no,no,no,no,D,shower bath toilet,Cornelis Schuytbuurt,3750,0.0,1
+58.0,2014.0,2,1,yes,yes,yes,yes,yes,no,unknown,lift storage_space toilet,Frans Halsbuurt,2150,0.0,1
+45.0,,3,1,no,no,no,yes,no,no,unknown,toilet,Nieuwe Kerk e.o.,1625,0.0,0
+80.0,1935.0,2,1,no,no,no,yes,no,no,D,no_facilities_listed,Leliegracht e.o.,2200,0.0,1
+40.0,2015.0,2,1,no,no,no,yes,no,no,A,shower toilet,Kop Zeedijk,1550,0.0,0
+70.0,1930.0,3,1,no,no,no,no,no,no,D,no_facilities_listed,IJselbuurt Oost,1650,0.0,0
+110.0,1725.0,3,2,no,no,no,yes,no,yes,unknown,bath toilet,Waterloopleinbuurt,2400,50.0,1
+106.0,1934.0,3,1,yes,no,no,yes,no,no,unknown,bath,Postjeskade e.o.,2250,0.0,1
+95.0,1920.0,4,1,yes,no,yes,yes,no,no,F,roof_terrace shower bath toilet,Columbusplein e.o.,1950,0.0,1
+70.0,1971.0,3,1,yes,yes,yes,yes,no,no,C,lift storage_space shower toilet,Bijlmermuseum Zuid,1295,0.0,0
+59.0,1889.0,3,1,no,no,yes,yes,no,no,E,no_facilities_listed,Hemonybuurt,1800,0.0,1
+128.0,1880.0,3,1,yes,yes,no,no,no,no,unknown,storage_space shower bath toilet,P.C. Hooftbuurt,2500,0.0,1
+112.0,2009.0,3,1,no,no,yes,yes,yes,no,unknown,lift shower bath toilet,Zuidas Zuid,2750,0.0,1
+210.0,1920.0,6,2,yes,no,yes,no,no,no,G,bath toilet,Minervabuurt Zuid,3500,0.0,1
+28.0,2014.0,2,1,no,no,yes,yes,no,no,A,no_facilities_listed,Willibrordusbuurt,1250,0.0,0
+60.0,1876.0,2,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Frans Halsbuurt,1650,0.0,0
+95.0,1882.0,3,1,yes,no,no,yes,no,no,unknown,shower toilet,Hemonybuurt,1850,0.0,1
+149.0,2015.0,4,2,yes,no,no,yes,no,no,A,lift shower bath toilet,Zuidas Zuid,4900,0.0,1
+80.0,1994.0,3,1,yes,no,no,no,no,no,unknown,shower toilet,Haarlemmerbuurt West,1925,0.0,1
+60.0,2003.0,2,1,no,no,no,yes,no,no,A,lift,Bedrijventerrein Landlust,1450,0.0,0
+89.0,1989.0,4,1,yes,no,no,yes,no,no,unknown,toilet,Banne Noordwest,1750,0.0,0
+171.0,2014.0,5,2,yes,yes,yes,no,yes,no,A,lift storage_space roof_terrace shower bath toilet,Uilenburg,4500,0.0,1
+80.0,2020.0,3,1,no,no,yes,yes,no,no,E,toilet,Valeriusbuurt Oost,2500,0.0,1
+56.0,1924.0,3,1,no,no,no,no,no,no,F,no_facilities_listed,Orteliusbuurt Zuid,1475,0.0,0
+108.0,2019.0,4,3,no,no,no,yes,no,no,A++,lift air_conditioning toilet,Kop Zeedijk,2950,0.0,1
+42.0,1903.0,2,1,no,no,no,no,no,no,A,roof_terrace,Van der Helstpleinbuurt,1650,0.0,0
+65.0,1920.0,3,1,no,no,no,yes,no,yes,B,no_facilities_listed,Columbusplein e.o.,1699,30.0,0
+75.0,1990.0,3,1,yes,no,no,yes,no,no,C,shower,Terrasdorp,1500,0.0,0
+120.0,1930.0,4,2,no,no,no,no,no,no,unknown,shower bath toilet,Beethovenbuurt,2500,0.0,1
+79.0,1800.0,3,1,no,no,no,no,no,no,unknown,no_facilities_listed,Bloemgrachtbuurt,1950,0.0,1
+105.0,2014.0,4,2,yes,no,yes,yes,no,no,A,toilet,Weesperzijde Midden/Zuid,2250,0.0,1
+80.0,2019.0,3,1,yes,no,yes,yes,yes,no,A,toilet,Zuidas Zuid,2500,0.0,1
+100.0,2016.0,3,2,yes,no,yes,no,no,no,A,toilet,Elandsgrachtbuurt,2150,0.0,1
+50.0,1800.0,2,1,no,no,no,no,no,no,unknown,toilet,Bloemgrachtbuurt,1700,0.0,0
+88.0,1982.0,4,1,no,yes,no,yes,no,no,C,storage_space,Gein Noordwest,1750,0.0,0
+55.0,1878.0,2,1,no,no,yes,yes,no,no,unknown,shower,Vondelparkbuurt West,1550,0.0,0
+95.0,1995.0,3,1,no,yes,no,yes,no,yes,B,storage_space shower bath toilet,Nieuw Sloten Noordwest,1450,45.0,0
+40.0,1890.0,2,1,no,no,yes,no,no,no,D,no_facilities_listed,Hercules Seghersbuurt,1495,0.0,0
+78.0,2004.0,2,1,no,yes,no,yes,no,no,B,lift storage_space shower bath toilet,Wittenburg,1700,0.0,0
+65.0,1812.0,2,1,no,no,yes,yes,no,no,unknown,no_facilities_listed,Hemelrijk,1250,0.0,0
+54.0,1934.0,3,1,no,no,no,no,no,no,D,toilet,Landlust Noord,1600,0.0,0
+106.0,1957.0,3,1,yes,no,no,yes,no,no,E,shower bath toilet,Prinses Irenebuurt,2250,0.0,1
+85.0,1900.0,4,1,no,no,no,yes,no,no,B,roof_terrace shower,Rembrandtpleinbuurt,2250,0.0,1
+60.0,1876.0,3,1,no,no,no,no,no,no,unknown,shower toilet,Frans Halsbuurt,1900,0.0,1
+110.0,1913.0,3,2,no,no,no,yes,no,no,A,air_conditioning shower bath toilet,Weesperzijde Midden/Zuid,2850,0.0,1
+180.0,1929.0,6,2,yes,yes,no,yes,no,yes,B,storage_space shower bath,Trompbuurt,3150,60.0,1
+38.0,1915.0,2,1,yes,no,no,no,no,no,C,shower toilet,Transvaalbuurt West,1200,0.0,0
+73.0,2017.0,3,1,no,no,yes,yes,no,no,A,lift toilet,Van der Helstpleinbuurt,2000,0.0,1
+170.0,1900.0,6,2,yes,no,yes,no,no,no,unknown,roof_terrace bath,Da Costabuurt Noord,4250,0.0,1
+47.0,1900.0,2,1,yes,no,no,yes,no,no,D,shower toilet,Cremerbuurt West,1650,0.0,0
+95.0,1883.0,3,1,yes,no,no,yes,no,no,G,toilet,Hercules Seghersbuurt,2300,0.0,1
+80.0,1900.0,3,1,yes,no,yes,yes,no,no,unknown,roof_terrace shower toilet,Cornelis Schuytbuurt,2400,0.0,1
+65.0,1904.0,3,1,no,no,yes,yes,no,no,C,toilet,Cremerbuurt Oost,1995,0.0,1
+84.0,1906.0,3,1,yes,no,no,yes,no,no,C,roof_terrace shower bath toilet,Schinkelbuurt Noord,2000,0.0,1
+50.0,2014.0,2,1,no,no,yes,no,no,no,A,no_facilities_listed,RI Oost terrein,1250,0.0,0
+82.0,2020.0,3,1,no,no,yes,yes,no,no,A++++,lift toilet,Buitenveldert Midden Zuid,1722,0.0,0
+60.0,2016.0,2,1,no,no,yes,yes,no,no,A,lift shower bath toilet,Oostenburg,1500,0.0,0
+130.0,,3,1,no,no,no,yes,no,no,unknown,cable_tv internet_connection toilet,Amstelveldbuurt,2800,0.0,1
+110.0,,3,1,yes,no,no,yes,no,no,G,lift bath toilet,Uilenburg,2350,0.0,1
+80.0,1980.0,3,1,yes,no,yes,yes,no,no,unknown,shower toilet,Elandsgrachtbuurt,2500,0.0,1
+92.0,1999.0,3,1,yes,no,yes,yes,no,no,B,lift shower bath toilet,De Aker Oost,1650,0.0,0
+84.0,1900.0,3,1,yes,yes,yes,no,no,no,D,storage_space shower toilet,Scheldebuurt Midden,1650,0.0,0
+116.0,2020.0,5,1,no,no,no,yes,no,no,A,roof_terrace bath,RI Oost terrein,1999,0.0,1
+75.0,1910.0,3,1,no,no,yes,no,no,no,D,shower bath toilet,Da Costabuurt Zuid,1850,0.0,1
+90.0,1923.0,3,1,yes,no,no,yes,no,no,unknown,shower toilet,Hondecoeterbuurt,2000,0.0,1
+60.0,1894.0,2,1,yes,no,no,yes,no,no,unknown,toilet,De Wittenbuurt Noord,1450,0.0,0
+50.0,1880.0,2,1,no,no,no,no,no,no,F,toilet,BG-terrein e.o.,1750,0.0,0
+54.0,1650.0,2,1,no,no,no,yes,no,no,unknown,bath,Leliegracht e.o.,1600,0.0,0
+68.0,1905.0,3,1,yes,no,no,yes,no,no,A,toilet,Weesperzijde Midden/Zuid,1800,0.0,1
+75.0,1670.0,3,1,no,no,yes,yes,no,no,unknown,toilet,Weteringbuurt,2250,0.0,1
+112.0,2020.0,4,1,no,no,no,no,no,no,unknown,no_facilities_listed,Markengouw Zuid,1850,0.0,1
+64.0,1940.0,3,1,yes,yes,no,no,no,yes,D,storage_space shower toilet,Erasmusparkbuurt West,1500,65.0,0
+87.0,1908.0,3,2,yes,no,no,no,no,no,A,shower bath toilet,Da Costabuurt Noord,2395,0.0,1
+72.0,2020.0,3,1,yes,yes,no,yes,no,no,A,lift storage_space shower toilet,Amstelkwartier Noord,1900,0.0,1
+74.0,1950.0,3,1,no,no,no,yes,no,no,B,no_facilities_listed,Betondorp,1650,0.0,0
+90.0,1900.0,3,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Felix Meritisbuurt,3000,0.0,1
+80.0,2018.0,3,1,yes,yes,yes,no,yes,no,unknown,lift storage_space roof_terrace shower toilet,Sloterpark,1625,0.0,0
+67.0,1800.0,3,1,no,no,no,no,no,no,unknown,roof_terrace bath toilet,Bloemgrachtbuurt,2000,0.0,1
+55.0,1906.0,1,1,no,no,no,no,no,no,B,no_facilities_listed,Willibrordusbuurt,1495,0.0,0
+140.0,1900.0,3,2,yes,yes,yes,yes,no,no,unknown,lift storage_space shower bath toilet,Cornelis Schuytbuurt,2950,0.0,1
+95.0,1967.0,3,1,yes,yes,no,yes,no,no,C,lift storage_space shower toilet,Prinses Irenebuurt,1850,0.0,1
+78.0,2020.0,3,1,no,no,yes,yes,no,no,A++++,lift toilet,Buitenveldert Midden Zuid,1746,0.0,0
+120.0,1730.0,3,1,no,no,yes,yes,no,no,unknown,toilet,Weteringbuurt,2500,0.0,1
+93.0,2006.0,3,1,yes,no,no,yes,no,no,A,lift toilet,Osdorp Midden Zuid,2150,0.0,1
+45.0,1984.0,2,1,no,no,no,no,no,no,E,shower toilet,Cornelis Troostbuurt,1150,0.0,0
+76.0,1967.0,4,1,yes,yes,yes,yes,no,no,E,lift storage_space toilet,Buitenveldert Zuidwest,1700,0.0,0
+40.0,1800.0,2,1,yes,no,no,yes,no,no,B,shower bath toilet,Weteringbuurt,1500,0.0,0
+118.0,2007.0,4,1,yes,yes,yes,no,yes,no,A,storage_space toilet,F-buurt,1850,0.0,1
+66.0,1930.0,3,1,yes,no,no,yes,no,no,C,roof_terrace bath,Aalsmeerwegbuurt Oost,1750,0.0,0
+110.0,1994.0,3,1,yes,yes,no,yes,no,no,unknown,lift storage_space shower toilet,Westelijke eilanden,1950,0.0,1
+92.0,1905.0,3,1,no,no,no,yes,no,no,G,lift bath toilet,Hemelrijk,2350,0.0,1
+77.0,1966.0,3,1,yes,no,no,yes,no,no,unknown,lift bath toilet,Buitenveldert Zuidoost,1500,0.0,0
+150.0,1985.0,3,1,no,no,no,no,no,no,unknown,lift roof_terrace shower bath toilet,Buitenveldert Zuidwest,2200,0.0,1
+97.0,2015.0,2,1,no,no,no,no,no,no,D,no_facilities_listed,Bijlmermuseum Zuid,1375,0.0,0
+80.0,1750.0,3,1,no,no,no,no,no,no,C,bath toilet,Burgwallen Oost,1995,0.0,1
+56.0,1913.0,3,1,yes,no,no,yes,no,no,E,no_facilities_listed,Schinkelbuurt Zuid,1900,0.0,1
+39.0,1905.0,2,1,no,no,no,yes,no,no,B,no_facilities_listed,Gouden Bocht,1650,0.0,0
+194.0,1997.0,3,1,no,no,yes,no,yes,no,B,lift air_conditioning toilet,Gelderlandpleinbuurt,4400,0.0,1
+50.0,1905.0,2,1,no,no,yes,yes,no,no,unknown,bath toilet,Nieuwe Kerk e.o.,1650,0.0,0
+60.0,2020.0,2,1,yes,no,no,yes,no,no,unknown,bath toilet,Weespertrekvaart,2000,0.0,1
+68.0,1905.0,2,1,yes,yes,no,yes,no,no,G,storage_space shower toilet,Marnixbuurt Zuid,1503,0.0,0
+100.0,,4,2,no,no,no,yes,no,no,B,toilet,Haarlemmerbuurt West,2350,0.0,1
+60.0,1980.0,2,1,no,no,no,yes,no,no,D,no_facilities_listed,L-buurt,1250,0.0,0
+48.0,1962.0,3,1,no,no,no,no,no,no,unknown,no_facilities_listed,Erasmusparkbuurt West,1550,0.0,0
+65.0,2018.0,3,1,yes,yes,yes,no,yes,no,A,lift storage_space shower toilet,Sloterpark,1700,0.0,0
+52.0,1975.0,2,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Leidsebuurt Noordoost,1500,0.0,0
+30.0,2015.0,2,1,yes,no,yes,yes,no,no,unknown,no_facilities_listed,Westelijke eilanden,1385,0.0,0
+75.0,1901.0,2,1,yes,no,no,yes,no,no,C,lift shower bath toilet,Da Costabuurt Noord,1700,0.0,0
+95.0,1967.0,3,1,no,no,no,yes,no,no,C,shower,Prinses Irenebuurt,2300,0.0,1
+66.0,1985.0,3,1,yes,no,no,yes,no,no,B,lift shower toilet,Vondelparkbuurt Oost,1700,0.0,0
+100.0,2008.0,3,1,yes,yes,yes,yes,no,no,unknown,storage_space shower toilet,K-buurt Zuidwest,1500,0.0,0
+82.0,2013.0,3,1,no,no,yes,yes,no,no,E,no_facilities_listed,Meer en Oever,1650,0.0,0
+111.0,1960.0,3,1,yes,no,no,no,no,no,D,lift shower toilet,Buitenveldert Oost Midden,1980,0.0,1
+75.0,1664.0,2,1,no,no,no,yes,no,no,unknown,bath toilet,Westelijke eilanden,1500,0.0,0
+63.0,1900.0,3,1,no,no,no,no,no,no,A,toilet,Zuiderkerkbuurt,2025,0.0,1
+70.0,1993.0,3,1,no,no,no,yes,no,no,C,lift,KNSM-eiland,1650,0.0,0
+85.0,1920.0,3,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Geuzenhofbuurt,1750,0.0,0
+102.0,2000.0,3,1,no,no,no,yes,no,no,C,shower toilet,Rapenburg,2250,0.0,1
+50.0,1920.0,2,1,no,no,no,yes,no,no,D,no_facilities_listed,Linnaeusparkbuurt,1399,0.0,0
+90.0,1880.0,3,1,no,no,no,yes,no,no,unknown,cable_tv internet_connection bath toilet,Leliegracht e.o.,1750,0.0,0
+33.0,1881.0,2,1,no,no,yes,yes,no,no,unknown,shower toilet,Vondelparkbuurt West,1290,0.0,0
+45.0,1929.0,2,1,no,no,no,no,no,no,unknown,shower toilet,Columbusplein e.o.,1600,0.0,0
+75.0,2019.0,3,1,yes,yes,yes,yes,yes,no,A,lift storage_space shower toilet,Banne Zuidoost,1650,0.0,0
+90.0,1999.0,3,1,no,yes,yes,yes,yes,no,unknown,lift storage_space shower toilet,Entrepot-Noordwest,1900,0.0,1
+60.0,1905.0,2,1,yes,no,yes,yes,no,no,B,shower toilet,de Plantage,1500,0.0,0
+78.0,2014.0,3,1,yes,no,no,no,no,no,B,no_facilities_listed,Elandsgrachtbuurt,2350,0.0,1
+60.0,2014.0,2,1,no,no,no,yes,no,no,C,cable_tv internet_connection lift shower,Bedrijventerrein Landlust,1395,0.0,0
+51.0,1900.0,2,1,no,no,no,yes,no,no,A,no_facilities_listed,Bloemgrachtbuurt,1550,0.0,0
+75.0,1932.0,2,1,yes,no,no,yes,no,no,C,bath toilet,Westlandgrachtbuurt,1500,0.0,0
+25.0,1900.0,2,1,no,no,no,no,no,no,C,bath toilet,Zaagpoortbuurt,1195,0.0,0
+62.0,2012.0,2,1,no,no,yes,no,no,no,A,no_facilities_listed,Veluwebuurt,1250,0.0,0
+65.0,1899.0,3,1,yes,no,no,yes,no,no,A,cable_tv internet_connection,Da Costabuurt Noord,2000,0.0,1
+65.0,1910.0,2,1,yes,yes,no,yes,no,no,unknown,lift air_conditioning storage_space shower bath toilet,Hondecoeterbuurt,1850,0.0,1
+90.0,1905.0,2,2,no,no,no,yes,no,no,B,roof_terrace shower toilet,Scheepvaarthuisbuurt,1900,0.0,1
+104.0,2009.0,3,1,yes,no,yes,yes,yes,no,A,lift shower bath,Zeeheldenbuurt,2500,0.0,1
+50.0,1930.0,3,1,yes,yes,no,yes,no,no,D,storage_space toilet,Landlust Noord,1550,0.0,0
+55.0,1923.0,3,1,yes,no,no,no,no,no,G,shower bath,IJselbuurt West,1650,0.0,0
+36.0,1903.0,2,1,yes,no,no,no,no,no,A,no_facilities_listed,Van der Helstpleinbuurt,1500,0.0,0
+100.0,2019.0,4,1,no,no,no,no,no,yes,A,shower toilet,Markengouw Zuid,1750,20.0,0
+125.0,1890.0,3,1,no,no,no,yes,no,no,D,lift bath toilet,Langestraat e.o.,2995,0.0,1
+77.0,1967.0,4,1,yes,no,yes,no,no,no,D,shower toilet,De Kleine Wereld,1400,0.0,0
+40.0,1906.0,2,1,yes,no,no,yes,no,no,D,shower,Hercules Seghersbuurt,1500,0.0,0
+75.0,1940.0,4,1,yes,no,no,yes,no,no,E,shower bath,Erasmusparkbuurt West,1575,0.0,0
+55.0,1924.0,2,1,yes,no,no,no,no,no,C,no_facilities_listed,Balboaplein e.o.,1200,0.0,0
+119.0,1913.0,3,1,no,no,no,no,no,no,E,no_facilities_listed,Valeriusbuurt West,2290,0.0,1
+110.0,1906.0,3,1,yes,no,no,yes,no,no,unknown,roof_terrace bath toilet,Helmersbuurt Oost,2400,0.0,1
+80.0,2004.0,2,1,yes,no,yes,yes,no,no,unknown,bath,Frederik Hendrikbuurt Zuidoost,1750,0.0,0
+85.0,1900.0,2,1,no,no,yes,yes,no,no,unknown,bath toilet,P.C. Hooftbuurt,2650,0.0,1
+75.0,2008.0,2,1,no,no,yes,yes,yes,no,unknown,lift shower toilet,Westerdokseiland,1750,0.0,0
+101.0,1979.0,4,1,no,yes,yes,no,no,no,B,lift storage_space roof_terrace shower,L-buurt,1600,0.0,0
+65.0,2017.0,2,1,no,no,no,yes,no,no,A,toilet,RI Oost terrein,1300,0.0,0
+91.0,2014.0,3,2,no,no,no,yes,no,no,A,shower bath,Uilenburg,2950,0.0,1
+55.0,1981.0,2,1,yes,yes,no,yes,no,no,E,lift storage_space,Hoptille,1400,0.0,0
+63.0,1930.0,3,1,yes,no,no,yes,no,no,C,shower,Van der Helstpleinbuurt,1895,0.0,1
+80.0,1884.0,2,1,yes,no,no,yes,no,no,A,toilet,Hercules Seghersbuurt,2532,0.0,1
+68.0,1963.0,3,1,yes,no,no,yes,no,no,C,no_facilities_listed,Gelderlandpleinbuurt,1800,0.0,1
+70.0,2005.0,3,1,no,no,no,no,no,no,unknown,no_facilities_listed,Delflandpleinbuurt West,1345,0.0,0
+90.0,1800.0,2,1,no,no,no,yes,no,no,unknown,shower toilet,Oude Kerk e.o.,1600,0.0,0
+75.0,1870.0,3,1,no,no,no,yes,no,no,unknown,bath toilet,Weteringbuurt,2250,0.0,1
+122.0,2018.0,4,2,yes,yes,yes,yes,yes,no,A,lift storage_space shower bath toilet,Bedrijvengebied Cruquiusweg,2750,0.0,1
+75.0,1910.0,3,1,yes,no,no,yes,no,no,unknown,shower toilet,Johannnes Vermeerbuurt,1675,0.0,0
+115.0,,5,1,no,no,no,yes,no,no,unknown,bath,Waterloopleinbuurt,2250,0.0,1
+87.0,1902.0,3,1,no,no,yes,no,no,no,F,no_facilities_listed,Pieter van der Doesbuurt,1995,0.0,1
+35.0,1900.0,2,1,no,no,no,yes,no,no,B,bath,Sarphatiparkbuurt,1525,0.0,0
+110.0,,3,1,no,no,no,yes,no,no,unknown,toilet,Amstelveldbuurt,2800,0.0,1
+65.0,1903.0,4,1,yes,no,no,no,no,no,D,no_facilities_listed,Pieter van der Doesbuurt,2150,0.0,1
+50.0,1981.0,2,1,yes,no,no,yes,no,no,B,shower,Dapperbuurt Noord,1550,0.0,0
+70.0,1895.0,2,1,no,no,no,no,no,no,E,no_facilities_listed,Frans Halsbuurt,1600,0.0,0
+28.0,1900.0,2,1,no,no,no,no,no,no,D,toilet,Burgwallen Oost,1100,0.0,0
+80.0,1800.0,3,2,no,no,yes,yes,no,no,C,no_facilities_listed,Spuistraat Noord,2600,0.0,1
+120.0,1892.0,3,1,no,no,no,yes,no,no,unknown,bath,Helmersbuurt Oost,2500,0.0,1
+60.0,1886.0,2,1,no,no,no,no,no,no,B,shower bath toilet,Spaarndammerbuurt Zuidwest,1400,0.0,0
+150.0,1880.0,3,3,yes,yes,yes,no,yes,no,unknown,lift fireplace storage_space roof_terrace shower bath toilet,Vondelparkbuurt Oost,4500,0.0,1
+72.0,1893.0,2,1,no,no,no,no,no,yes,unknown,toilet,Swammerdambuurt,1850,60.0,1
+80.0,1900.0,2,1,yes,no,no,yes,no,no,unknown,no_facilities_listed,WG-terrein,1500,0.0,0
+130.0,1969.0,4,1,no,no,no,yes,no,no,E,lift bath toilet,Buitenveldert Zuidoost,2700,0.0,1
+47.0,1930.0,2,1,yes,no,yes,no,no,no,A,toilet,Westerstaatsman,1400,0.0,0
+45.0,1750.0,2,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Van Loonbuurt,1250,0.0,0
+64.0,1906.0,2,1,no,no,no,yes,no,no,E,internet_connection roof_terrace shower bath toilet,Rapenburg,1950,0.0,1
+98.0,1883.0,3,1,no,no,no,yes,no,no,unknown,no_facilities_listed,Hemonybuurt,2195,0.0,1
+57.0,1919.0,2,1,no,no,no,no,no,no,unknown,roof_terrace shower toilet,Spuistraat Zuid,1550,0.0,0
+100.0,1905.0,4,1,no,no,no,yes,no,no,unknown,bath,Zuiderkerkbuurt,1850,0.0,1
+67.0,2019.0,2,1,no,yes,yes,yes,yes,no,B,lift storage_space roof_terrace shower toilet,De Eenhoorn,1405,0.0,0
+52.0,1900.0,2,1,yes,no,yes,yes,no,no,G,toilet,Cremerbuurt West,1650,0.0,0
+77.0,1960.0,2,1,no,yes,no,yes,no,no,D,storage_space shower,Zuiderkerkbuurt,2650,0.0,1
+55.0,1800.0,4,2,no,yes,no,yes,no,no,D,storage_space bath,Spuistraat Noord,1750,0.0,0
+85.0,1930.0,2,1,yes,no,no,yes,no,no,G,shower bath toilet,Beethovenbuurt,1675,0.0,0
+42.0,2018.0,2,1,no,no,no,yes,no,no,A,shower toilet,Hemelrijk,1800,0.0,1
+135.0,1905.0,5,1,yes,yes,yes,no,no,yes,E,storage_space shower toilet,Cornelis Schuytbuurt,6500,29.0,1
+75.0,1906.0,2,1,no,no,yes,yes,no,no,unknown,no_facilities_listed,Hemelrijk,1400,0.0,0
+55.0,1902.0,2,1,yes,no,no,yes,no,no,C,toilet,Sarphatiparkbuurt,1450,0.0,0
+55.0,1890.0,2,1,yes,no,no,yes,no,no,D,toilet,WG-terrein,1600,0.0,0
+58.0,1951.0,3,1,yes,no,no,yes,no,no,E,shower,Erasmusparkbuurt West,1425,0.0,0
+54.0,1937.0,2,1,yes,no,no,yes,no,no,D,shower toilet,Spaarndammerbuurt Zuidoost,1500,0.0,0
+65.0,1911.0,2,1,no,no,no,no,no,no,E,shower toilet,Valeriusbuurt Oost,1500,0.0,0
+44.0,1900.0,2,1,no,no,no,no,no,no,A,no_facilities_listed,Zuiderkerkbuurt,1450,0.0,0
+90.0,2014.0,3,2,yes,no,yes,yes,no,no,A,swimming_pool lift air_conditioning shower bath toilet,Uilenburg,3000,0.0,1
+100.0,1995.0,4,1,no,no,yes,yes,yes,no,C,no_facilities_listed,Banne Zuidoost,1950,0.0,1
+49.0,1880.0,2,1,no,no,yes,yes,no,no,E,no_facilities_listed,Hemonybuurt,1595,0.0,0
+65.0,1879.0,2,1,no,no,no,yes,no,no,unknown,shower toilet,P.C. Hooftbuurt,1225,0.0,0
+75.0,1905.0,3,1,no,no,no,yes,no,no,unknown,shower,Zuiderkerkbuurt,1850,0.0,1
+120.0,1869.0,3,2,yes,no,no,yes,no,no,unknown,bath,Weteringbuurt,3400,0.0,1
+100.0,2003.0,3,1,no,no,yes,yes,yes,no,unknown,no_facilities_listed,Haveneiland Zuidwest/Rieteiland West,1900,0.0,1
+31.0,1876.0,2,1,no,no,yes,yes,no,no,unknown,no_facilities_listed,Gerard Doubuurt,1350,0.0,0
+55.0,1984.0,2,1,yes,yes,yes,yes,no,no,C,storage_space shower,Venserpolder West,1450,0.0,0
+150.0,1922.0,4,1,no,no,no,no,no,no,D,no_facilities_listed,Trompbuurt,2500,0.0,1
+50.0,1790.0,2,1,no,no,yes,yes,no,no,D,lift air_conditioning shower toilet,Nes e.o.,1400,0.0,0
+85.0,1901.0,3,1,no,no,no,yes,no,no,D,toilet,Nieuwe Kerk e.o.,1850,0.0,1
+80.0,1912.0,2,1,yes,no,no,no,no,no,C,no_facilities_listed,Landlust Zuid,1700,0.0,0
+96.0,2003.0,4,1,yes,no,yes,yes,no,no,unknown,toilet,Park de Meer,1650,0.0,0
+80.0,,3,1,no,no,no,no,no,no,unknown,shower bath,Burgwallen Oost,1995,0.0,1
+45.0,2018.0,2,1,no,no,no,no,no,no,A,no_facilities_listed,Bloemgrachtbuurt,1550,0.0,0
+50.0,1880.0,2,1,no,no,no,no,no,no,F,no_facilities_listed,BG-terrein e.o.,1750,0.0,0
+55.0,1976.0,3,1,no,no,yes,yes,no,no,B,shower toilet,Leidsegracht Zuid,1750,0.0,0
+75.0,1900.0,3,1,no,no,yes,yes,no,no,unknown,roof_terrace bath toilet,Concertgebouwbuurt,2300,0.0,1
+85.0,1966.0,3,1,yes,yes,no,yes,no,no,C,lift storage_space toilet,Buikslotermeer Noord,1550,0.0,0
+105.0,1886.0,2,1,no,no,no,yes,no,no,G,no_facilities_listed,Alexanderplein e.o.,1700,0.0,0
+78.0,2012.0,2,1,no,yes,no,no,no,no,C,storage_space shower bath toilet,Hemonybuurt,1700,0.0,0
+55.0,1901.0,3,1,yes,no,no,yes,no,no,A,toilet,Cremerbuurt West,1700,0.0,0
+40.0,1923.0,2,1,no,no,no,yes,no,no,unknown,cable_tv internet_connection,Anjeliersbuurt Noord,1190,0.0,0
+75.0,1902.0,3,1,no,no,yes,no,no,no,B,roof_terrace shower bath toilet,Cornelis Schuytbuurt,1850,0.0,1
+88.0,1900.0,3,1,no,no,no,yes,no,no,C,toilet,Bloemgrachtbuurt,1850,0.0,1
+45.0,2019.0,2,1,no,no,yes,yes,no,yes,A,shower toilet,Zuidas Zuid,1850,12.0,1
+85.0,1918.0,3,1,yes,no,no,yes,no,no,unknown,toilet,Valeriusbuurt West,2250,0.0,1
+106.0,1968.0,3,1,yes,yes,no,yes,no,no,E,lift storage_space shower toilet,Buitenveldert Oost Midden,1900,0.0,1
+75.0,1886.0,2,1,yes,no,no,yes,no,no,unknown,fireplace toilet,Frederik Hendrikbuurt Noord,1850,0.0,1
+85.0,1900.0,2,1,no,yes,no,yes,no,yes,D,lift storage_space,Felix Meritisbuurt,1950,1.0,1
+121.0,1968.0,4,1,no,no,no,yes,no,no,unknown,lift shower bath toilet,Buitenveldert Midden Zuid,2400,0.0,1
+58.0,1893.0,3,1,yes,yes,no,no,no,no,A,storage_space shower toilet,Lizzy Ansinghbuurt,1750,0.0,0
+68.0,1988.0,3,1,no,no,no,no,no,no,C,no_facilities_listed,Middelveldsche Akerpolder,1600,0.0,0
