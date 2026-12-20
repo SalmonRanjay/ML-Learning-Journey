@@ -1,0 +1,2 @@
+model,MAE,RMSE,R2
+Neural net (embeddings),227.213,377.388,0.734
