@@ -54,3 +54,23 @@ jupyter lab notebooks/
 ## Code style
 
 Code follows Clean Code: small single-purpose functions with descriptive names, dataclasses instead of long parameter lists, no flag arguments. Each notebook opens with a **toolbox** cell holding the functions it introduces; the cells below call them. When two notebooks need the same code, it moves into the small `journey/` package instead of being copied, and the branch where that happens says so.
+
+## v2: one growing notebook, class-based (`opus_notebooks/`)
+
+v2 retells the same journey as **one notebook that grows the way a developer builds one file**. Each phase copies the previous notebook under the next name and adds only the new work below it, so `09_neural_net_classification.ipynb` contains every phase and runs top to bottom on its own. Each stage is frozen on its own branch, and each branch keeps the earlier files:
+
+| Branch | Notebook added |
+|---|---|
+| `v2/01-data-import` | `opus_notebooks/01_data_import.ipynb` |
+| `v2/02-data-quality` | `opus_notebooks/02_data_quality.ipynb` |
+| `v2/03-eda` | `opus_notebooks/03_exploratory_analysis.ipynb` |
+| `v2/04-cleaning-features` | `opus_notebooks/04_cleaning_and_features.ipynb` |
+| `v2/05-preprocessing-pipeline` | `opus_notebooks/05_preprocessing_pipeline.ipynb` |
+| `v2/06-regression-models` | `opus_notebooks/06_regression_models.ipynb` |
+| `v2/07-classification-models` | `opus_notebooks/07_classification_models.ipynb` |
+| `v2/08-neural-net-regression` | `opus_notebooks/08_neural_net_regression.ipynb` |
+| `v2/09-neural-net-classification` | `opus_notebooks/09_neural_net_classification.ipynb` |
+
+To see what a phase added, diff two consecutive notebooks on the last branch, or open the newer one and scroll to its `# Phase 0N` heading.
+
+The work is done by small classes in Spring Boot style roles: `ProjectConfig` (configuration), `FileManager` (the only class that touches disk), services such as `DataLoader`, `QualityInspector`, `DataCleaner`, `RegressionEvaluator` and `Trainer`, factories such as `PreprocessorFactory`, and `*Plotter` classes that only draw. Later phases reuse earlier classes unchanged, so no shared `journey/` package is needed. v2 writes its outputs to `data_v2/`; the v1 notebooks, `journey/` and `data/` are untouched. The coding rules are in `CLAUDE.md`.
